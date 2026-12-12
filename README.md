@@ -51,7 +51,7 @@ python automation/"VirusTotal automation.py"
 
 Snort
 웹 공격 & Command Injection | OS Command Injection 기반 봇넷 드로퍼 다운로드 시도 탐지 (wget, chmod), 도발형 악성 스캐너 User-Agent 탐지 (r00ts3c)
-최신 취약점 및 랜섬웨어 | CitrixBleed 2 Auth Bypass (CVE-2025-5777), Palo Alto PAN-OS Auth Bypass (CVE-2026-0300), Oracle OIM RCE (CVE-2026-21992), Langflow Unauthenticated RCE (CVE-2026-33017), **NemesIIS IIS/ASP.NET Unauthenticated RCE (CVE-2026-142748)** — 시도/성공 단계 분리 탐지, 3개 엔진 pcap 검증 ([상세](nemesiis-cve-2026-142748/))
+최신 취약점 및 랜섬웨어 | CitrixBleed 2 Auth Bypass (CVE-2025-5777), Palo Alto PAN-OS Auth Bypass (CVE-2026-0300), Oracle OIM RCE (CVE-2026-21992), Langflow Unauthenticated RCE (CVE-2026-33017), **NemesIIS IIS/ASP.NET Unauthenticated RCE (CVE-2026-142748)** — 시도/성공 단계 분리 탐지, 3개 엔진 pcap 검증 ([룰](nemesiis-cve-2026-142748/) · [분석 글](https://cloudseclogbook.tistory.com/28))
 인텔리전스 기반 C2 차단 | Anubis (Sphinx) 랜섬웨어 공격 인프라 (Remotely C2, MeshAgent C2, Typosquatted ScreenConnect Relay, MEGA S4 Exfiltration Path), 신종 라부바RAT (LabubaRAT) C2 패널 통신 탐지
 인프라 및 시스템 RCE	| Apache log4j RCE, Microsoft HTTP.sys RCE (CVE-2021-31166), SMBGhost (CVE-2020-0796), Redis RCE (CVE-2022-0543)
 엔터프라이즈 솔루션	| Cisco ISE (CVE-2026-20029), Confluence OGNL Injection (CVE-2023-22527), Citrix NetScaler RCE (CVE-2023-3519), ipTIME CGI Session Bypass (CVE-2026-24498)
